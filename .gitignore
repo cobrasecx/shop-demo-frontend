@@ -26,5 +26,8 @@ dist-ssr
 #ENV
 .env
 
+# Deploy gh-pages
+deploy.sh
+
 # PENDIENTES
 PENDIENTES.txt

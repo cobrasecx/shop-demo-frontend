@@ -28,16 +28,19 @@ const SearchingBar = ({
     } catch (error) {
       setIsError(true);
     }
-  }, [term]);
+  }, [term, setProducts, setModal, setModalSearchProducts]);
 
   useEffect(() => {
+	  const timeoutId = setTimeout(() => {
     if (term !== "") getProductsUser();
     else {
       setProducts([]);
       setModal(false);
       setModalSearchProducts(false);
-    }
-  }, [getProductsUser]);
+    }}, 300)
+        
+    return () => clearTimeout(timeoutId)
+  }, [term, getProductsUser, setProducts, setModal, setModalSearchProducts]);
 
   const handleChange = (e) => {
     setTerm(e.target.value);

@@ -49,11 +49,7 @@ export const router = createHashRouter([{
     {
       path: "user/shopping-cart/:userCode/pending",
       element: <Components.PendingPayment />,
-    },
-    {
-      path: "contact/:username/:code",
-      element: <Components.Contact />,
-    },
+    },    
     {
       path: "admin",
       element: <Components.MainAdmin />,

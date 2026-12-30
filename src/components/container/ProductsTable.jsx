@@ -119,7 +119,7 @@ export const ProductsTable = ({
         <div className={"w-100 d-flex justify-content-center"}>
           <div
             className={"table-responsive overflow-auto"}
-            style={{ width: "75%", MaxHeight: "500px" }}
+            style={{ width: "75%", maxHeight: "500px" }}
           >
             <table
               className={"table table-hover table-sm"}

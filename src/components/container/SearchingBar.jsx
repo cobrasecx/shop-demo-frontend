@@ -31,7 +31,7 @@ const SearchingBar = ({
   }, [term]);
 
   useEffect(() => {
-    if (term != "") getProductsUser();
+    if (term !== "") getProductsUser();
     else {
       setProducts([]);
       setModal(false);
